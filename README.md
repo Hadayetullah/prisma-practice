@@ -1,0 +1,1 @@
+## Learning and practicing Prisma ORM
